@@ -1,0 +1,11 @@
+.hero h1{font-size:clamp(34px,4vw,56px);letter-spacing:.05em}
+:root{--brand-serif:'Noto Serif TC','Source Han Serif TC','Songti TC','PMingLiU','MingLiU',serif;--brand-latin:Georgia,'Times New Roman',serif}
+body{font-family:var(--brand-serif);font-size:16px;line-height:1.95}
+h1,h2,h3,.serif,.brand strong,.edm-card .edm-info strong{font-family:var(--brand-serif)}
+.brand small,.eyebrow,.section-number,.amount{font-family:var(--brand-latin)}
+button,input,select,textarea,.amount small{font-family:var(--brand-serif)}
+.hero-art img{height:auto;object-fit:contain;border-radius:0}
+.hero-art:after{border-radius:0}
+@media(max-width:760px){.hero-art img{height:auto}.hero-art{padding:0 12px 18px 0}.hero-art:after{inset:18px 0 0 18px}}
+@media(max-width:760px){.hero h1{font-size:clamp(30px,8.5vw,40px)}}
+@media(max-width:760px){nav{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;text-align:center}nav>a{white-space:nowrap}nav .button{grid-column:1/-1;padding:8px}.page-lead h1{font-size:30px;letter-spacing:.035em}}
